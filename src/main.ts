@@ -10,6 +10,6 @@ import './bases/Tarea-01'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <div>
-    <h1>Hola Mundo</h1>
+    <h1></h1>
   </div>
 `;
