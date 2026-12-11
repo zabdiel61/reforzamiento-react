@@ -1,4 +1,4 @@
-import './style.css'
+import "./style.css";
 // import './bases/01-const-let'
 // import './bases/02-template-string'
 // import './bases/03-object-literal'
@@ -10,12 +10,12 @@ import './style.css'
 // import './bases/08-imp-exp'
 // import { getHeroesByOwner } from './bases/08-imp-exp';
 // import { Owner } from './data/heroes.data';
-import './bases/09-promises'
+// import './bases/09-promises'
+import "./bases/10-fetch-api";
 
-
-document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
+document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <div>
-    <h1></h1>
+    <h1>Hola mundo</h1>
   </div>
 `;
 
